@@ -36,7 +36,7 @@ gem "thruster", require: false
 gem "image_processing", "~> 1.2"
 
 # MongoDB ODM for dual-write (secondary store for analytics/audit)
-gem "mongoid", "~> 9.0"
+gem "mongoid", "~> 9.1"
 
 # JWT authentication
 gem "jwt", "~> 2.9"
